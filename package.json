@@ -1,0 +1,23 @@
+{
+  "name": "ecommerce-playwright-ts",
+  "version": "1.0.0",
+  "description": "E-Commerce Test Automation — Playwright + TypeScript",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test --grep @ui",
+    "test:api": "npx playwright test --grep @api",
+    "test:login": "npx playwright test --grep @login",
+    "test:search": "npx playwright test --grep @search",
+    "test:register": "npx playwright test --grep @register",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:webkit": "npx playwright test --project=webkit",
+    "test:headed": "npx playwright test --headed",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "latest",
+    "typescript": "latest",
+    "dotenv": "latest"
+  }
+}
